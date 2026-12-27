@@ -11,26 +11,26 @@
         "name": "NTK",
         "packageName": "eu.kanade.tachiyomi.extension.ko.ntk",
         "resources": {
-          "apkUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.43.apk",
+          "apkUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.45.apk",
           "iconUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/icon/eu.kanade.tachiyomi.extension.ko.ntk.png",
-          "jarUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/jar/tachiyomi-ko.ntk-v1.6.43.jar"
+          "jarUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/jar/tachiyomi-ko.ntk-v1.6.45.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106043",
-        "versionName": "1.6.43",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "7381471216199971485",
             "name": "NTK \ub9cc\ud654",
             "language": "ko",
-            "homeUrl": "https://newtoki1.org"
+            "homeUrl": "https://toki45.com"
           },
           {
             "id": "2180431219753503027",
             "name": "NTK \uc6f9\ud230",
             "language": "ko",
-            "homeUrl": "https://newtoki1.org"
+            "homeUrl": "https://toki45.com"
           }
         ]
       }
