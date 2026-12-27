@@ -2,7 +2,7 @@
 
 Custom Mihon / Tachiyomi extension repository for the Korean **NTK** (newtoki) source.
 
-- Current version: **v1.6.47** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.47.apk)
+- Current version: **v1.6.48** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.48.apk)
 
 ## Add to Mihon / Tachiyomi
 
@@ -31,8 +31,12 @@ paths.
 ## Features
 
 - **Two sources, one extension** — 만화 (manhwa) and 웹툰 (webtoon) listings, latest updates, and search.
-- **Filters** — browse by genre and sort order. Available filters depend on the site and source.
-  Initial consonant (초성) filtering is available on `newtoki1.org`.
+- **Filters** — multi-select include/exclude filters for genres, platforms, webtoon categories, and
+  days, plus adult genre exclusion (both sites), manga ranking, and initial consonant (초성) on
+  `newtoki1.org`.
+- **Faster loading & CDN fallback** — HTTP fast-path with automatic WebView fallback, parallel
+  `epage` chapter loading, direct Toki image API with WebView fallback, CDN mirror/extension
+  normalization, and instant paid-chapter detection.
 - **Full chapter list** — follows the site's `epage` chapter pagination so long serials are not cut off.
 - **Chapter recognition** — numbered episodes (`73화`, `73-1화`, `5화. 부제`) are recognised as
   chapters; volumes (`77권`) stay separate and are grouped after specials.
