@@ -2,7 +2,7 @@
 
 Custom Mihon / Tachiyomi extension repository for the Korean **NTK** (newtoki) source.
 
-- Current version: **v1.6.45** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.45.apk)
+- Current version: **v1.6.46** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.46.apk)
 
 ## Add to Mihon / Tachiyomi
 
