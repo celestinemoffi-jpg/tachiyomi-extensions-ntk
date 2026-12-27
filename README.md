@@ -2,7 +2,7 @@
 
 Custom Mihon / Tachiyomi extension repository for the Korean **NTK** (newtoki) source.
 
-- Current version: **v1.6.46** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.46.apk)
+- Current version: **v1.6.47** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.47.apk)
 
 ## Add to Mihon / Tachiyomi
 
@@ -21,10 +21,12 @@ Then open **Browse → Extensions** and install **NTK**.
 | NTK 만화 | ko | `/manhwa` | NSFW |
 | NTK 웹툰 | ko | `/webtoon` | |
 
-The default site is `https://toki45.com`. In **Extension settings → Base URL**, enter
-`https://newtoki1.org` to use the original site or update the numbered Toki address
-if it changes. Set the URL separately for each source. Switching sites keeps the same
-source ID. Library entries and reading history depend on matching work and chapter paths.
+The default site is `https://toki45.com`. In **Extension settings → 사이트 선택**, switch between
+`Toki` (`https://tokiXX.com`) and the fixed `Newtoki` (`https://newtoki1.org`). If Toki's domain
+number changes, update it in **Toki 도메인 번호** (enter a number like `46` or a `tokiXX.com` URL;
+leave blank to reset to the default). Set preferences separately for each source. Switching sites
+keeps the same source ID. Library entries and reading history depend on matching work and chapter
+paths.
 
 ## Features
 
