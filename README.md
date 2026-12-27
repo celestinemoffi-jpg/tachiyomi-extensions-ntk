@@ -2,7 +2,7 @@
 
 Custom Mihon / Tachiyomi extension repository for the Korean **NTK** (newtoki) source.
 
-- Current version: **v1.6.43**
+- Current version: **v1.6.45** · [Download APK](https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.45.apk)
 
 ## Add to Mihon / Tachiyomi
 
@@ -21,14 +21,16 @@ Then open **Browse → Extensions** and install **NTK**.
 | NTK 만화 | ko | `/manhwa` | NSFW |
 | NTK 웹툰 | ko | `/webtoon` | |
 
-The shipped default domain is `newtoki1.org`. If the site moves, change it in
-**Extension settings → Base URL** — no update is required for a domain change.
+The default site is `https://toki45.com`. In **Extension settings → Base URL**, enter
+`https://newtoki1.org` to use the original site or update the numbered Toki address
+if it changes. Set the URL separately for each source. Switching sites keeps the same
+source ID. Library entries and reading history depend on matching work and chapter paths.
 
 ## Features
 
 - **Two sources, one extension** — 만화 (manhwa) and 웹툰 (webtoon) listings, latest updates, and search.
-- **Filters** — sort order, genre, publication status (만화), category / day of week / platform (웹툰),
-  and initial consonant (초성). Filters apply to browsing only, not keyword search.
+- **Filters** — browse by genre and sort order. Available filters depend on the site and source.
+  Initial consonant (초성) filtering is available on `newtoki1.org`.
 - **Full chapter list** — follows the site's `epage` chapter pagination so long serials are not cut off.
 - **Chapter recognition** — numbered episodes (`73화`, `73-1화`, `5화. 부제`) are recognised as
   chapters; volumes (`77권`) stay separate and are grouped after specials.
@@ -39,6 +41,8 @@ The shipped default domain is `newtoki1.org`. If the site moves, change it in
   app entry.
 
 ## Troubleshooting
+
+- **Site verification** — open the source in Mihon’s WebView, complete verification, then retry.
 
 - **Images won't load / reader times out** — the reader needs the WebView (and, on some devices,
   Chrome/WebView component up to date). Retry the chapter; if the domain changed, update the base
