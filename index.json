@@ -11,13 +11,13 @@
         "name": "NTK",
         "packageName": "eu.kanade.tachiyomi.extension.ko.ntk",
         "resources": {
-          "apkUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.50.apk",
+          "apkUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/apk/tachiyomi-ko.ntk-v1.6.51.apk",
           "iconUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/icon/eu.kanade.tachiyomi.extension.ko.ntk.png",
-          "jarUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/jar/tachiyomi-ko.ntk-v1.6.50.jar"
+          "jarUrl": "https://celestinemoffi-jpg.github.io/tachiyomi-extensions-ntk/jar/tachiyomi-ko.ntk-v1.6.51.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106050",
-        "versionName": "1.6.50",
+        "versionCode": "106051",
+        "versionName": "1.6.51",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
